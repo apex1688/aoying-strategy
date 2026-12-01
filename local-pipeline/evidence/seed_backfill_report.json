@@ -1,0 +1,63 @@
+{
+ "sources": {
+  "positions.csv": "/mnt/apex20260930/apps/aoying-strategy/downloads/positions.csv",
+  "orders.csv": "/mnt/apex20260930/apps/aoying-strategy/downloads/orders.csv",
+  "fills.csv": "/mnt/apex20260930/apps/aoying-strategy/downloads/fills.csv",
+  "transfers.csv": "/mnt/apex20260930/apps/aoying-strategy/downloads/transfers.csv"
+ },
+ "counts": {
+  "position-history": 108,
+  "order-history": 278,
+  "trade-history": 6994,
+  "transfer-history": 16,
+  "performance_charts_keys": [
+   "chart_180D_AUM",
+   "chart_180D_MDD",
+   "chart_180D_PNL",
+   "chart_180D_ROI",
+   "chart_90D_PNL",
+   "chart_90D_ROI",
+   "chart_ALL_AUM",
+   "chart_ALL_MDD",
+   "chart_ALL_PNL",
+   "chart_ALL_ROI",
+   "coin_180D",
+   "coin_30D",
+   "coin_7D",
+   "coin_90D",
+   "coin_ALL",
+   "perf_180D",
+   "perf_30D",
+   "perf_7D",
+   "perf_90D"
+  ],
+  "x_posts": 1007,
+  "posts_trades": "copied from repo data/posts_trades.json (xanalyze output, not recomputed)"
+ },
+ "gaps": {
+  "position-history": [
+   "live payload fields not present in downloads/positions.csv are NOT reconstructed (positionStatus/closeType/netProfit/... ) - analyze.py only reads the mapped ones"
+  ],
+  "order-history": [
+   "live payload fields not present in downloads/orders.csv are NOT reconstructed",
+   "position_id in orders.csv is an analyze.py-derived mapping (not a live field) -> dropped"
+  ],
+  "trade-history": [
+   "live payload fields not present in downloads/fills.csv are NOT reconstructed (id/commissionAsset/positionId/...)",
+   "repo fills.csv holds 6994 rows but the live endpoint reports 61596 fills -> history before 2026-11-21 is NOT in the repo and cannot be rebuilt"
+  ],
+  "transfer-history": [
+   "live payload fields not present in downloads/transfers.csv are NOT reconstructed"
+  ],
+  "performance_charts": [
+   "chart_7D_* / chart_30D_* daily series are NOT in the repo (only 90D and 180D were archived)",
+   "chart_365D_* raw series are NOT in the repo; chart_ALL_* is seeded from the archived 180D series",
+   "coin_*/perf_* rollups come from data/summary.json (real values, no series)"
+  ],
+  "x_posts": [
+   "created_utc / ts are DERIVED from created_sgt (minute precision, seconds set to 00)",
+   "labeled is INFERRED as cls in (P,C,M,F); the live labeled flag is not in the repo",
+   "x_manual_labels.json (author hand labels) is absent -> xanalyze is skipped, not faked"
+  ]
+ }
+}

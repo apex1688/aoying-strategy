@@ -1,0 +1,29 @@
+{
+ "position-history": {
+  "fetched": 108,
+  "new": 0,
+  "total": 108
+ },
+ "new_positions": [],
+ "order-history": {
+  "fetched": 274,
+  "new": 0,
+  "total": 278
+ },
+ "transfer-history": {
+  "fetched": 16,
+  "new": 0,
+  "total": 16
+ },
+ "fill_gap": {
+  "gap": false,
+  "prev_max": 1796012319000,
+  "fetched_min": 1795269872000,
+  "fetched": 6050
+ },
+ "trade-history": {
+  "fetched": 6050,
+  "new": 0,
+  "total": 6994
+ }
+}

@@ -39,7 +39,7 @@ function render(){
   destroyCharts();nav();
   const S=D.summary,st=S.stats;
   $('#app').innerHTML=hero(S)+overview(S)+fullSec()+profile(S)+indicators(S)+tradesSec()+sides(S)+postsx()+posts();
-  $('#footer').innerHTML=`<div>${T('由 大橙子 制作','Made by 大橙子')} · <a href="https://x.com/0xVeryBigOrange" target="_blank" rel="noopener">@0xVeryBigOrange</a> · <a href="https://github.com/0xVeryBigOrange/aoying-strategy" target="_blank" rel="noopener">GitHub</a></div>
+  $('#footer').innerHTML=`<div>${T('由 zgysgx 制作','Made by zgysgx')} · <a href="https://x.com/zgysgx" target="_blank" rel="noopener">@zgysgx</a> · <a href="https://github.com/apex1688/aoying-strategy" target="_blank" rel="noopener">GitHub</a></div>
    <div style="margin-top:6px">${T('数据截至 '+ASOF()+'（每晚自动更新），来自币安带单公开/非官方接口、币安合约公开K线、@thankUcrypto 公开推文。策略部分为统计推断，不是交易者本人公布的策略，不构成投资建议。与熬鹰本人及币安无关。','Data as of '+ASOF()+' (refreshed nightly) from Binance copy-trading public/unofficial endpoints, Binance futures public klines and @thankUcrypto public posts. The strategy is statistical inference, not the trader\'s published method, and not investment advice. Not affiliated with the trader or Binance.')}</div>`;
   drawEquity('closed');drawCopier();drawFull();bindAll();
 }
@@ -59,7 +59,7 @@ function verdict(S){const st=S.stats,o=st.overall,sh=st.short,PT=D.posts_trades|
  
 return `<div class="verdict"><div class="vtop"><span class="vbadge">${T('一句话结论','TL;DR')}</span><span class="vupd">${T('最后更新 ','Updated ')}${ASOF()}</span></div><p class="vtext">${T(zh,en)}</p>${dualWindow()}
  <div class="vchips">${chips.map(x=>`<div class="vchip"><div class="vl">${x[0]}</div><div class="vv">${x[1]}</div><div class="vs">${x[2]}</div></div>`).join('')}</div>
- <a class="vby" href="https://x.com/0xVeryBigOrange" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>${T('分析：大橙子 @0xVeryBigOrange','Analysis by 大橙子 @0xVeryBigOrange')}</a></div>`}
+ <a class="vby" href="https://x.com/zgysgx" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>${T('分析：zgysgx','Analysis by zgysgx')}</a></div>`}
 function hero(S){const L=S.lead;return `<div class="hero">${verdict(S)}<h1>${T('熬鹰资本：从 '+NP()+' 笔实盘反推他的交易策略','熬鹰资本 (Aoying): reverse-engineering a strategy from '+NP()+' live trades')}</h1>
  <p>${T('币安带单号','Binance lead portfolio')} <a href="https://www.binance.com/zh-CN/copy-trading/lead-details/${L.portfolio_id}" target="_blank" rel="noopener">${L.portfolio_id}</a> · X <a href="https://x.com/thankUcrypto" target="_blank" rel="noopener">@thankUcrypto</a></p>
  <div style="margin-top:10px">${(L.tags||[]).map(t=>`<span class="badge">${esc(tagName(t))}</span>`).join('')}<span class="badge">${T('跟单','Copiers')} ${L.followers}/1000</span><span class="badge">${T('分润','Profit share')} ${L.profit_share}%</span></div>

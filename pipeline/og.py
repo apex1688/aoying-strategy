@@ -23,7 +23,7 @@ h1{{font-size:58px;margin:26px 0 8px;line-height:1.15}}.s{{color:#8a94a8;font-si
 </style></head><body><span class="b">🦅 策略拆解 · Strategy Deep Dive</span>
 <h1>熬鹰资本 @thankUcrypto</h1><div class="s">币安带单实盘交易记录 · 风险指标 · 推文 × 交易 · 每晚自动更新</div>
 <div class="g">{''.join(f'<div class="c"><div class="l">{a}</div><div class="v">{b}</div><div class="n">{c}</div></div>' for a,b,c in chips)}</div>
-<div class="f"><span>数据截至 {S.get('generated_sgt','')[:16]} (UTC+8)</span><span>分析：大橙子 @0xVeryBigOrange</span></div></body></html>'''
+<div class="f"><span>数据截至 {S.get('generated_sgt','')[:16]} (UTC+8)</span><span>分析：zgysgx @zgysgx</span></div></body></html>'''
 async def run():
     async with async_playwright() as p:
         b=await p.chromium.launch(); pg=await b.new_page(viewport={'width':1200,'height':630})

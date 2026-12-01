@@ -1,0 +1,83 @@
+{
+"overall": {
+"n": 108,
+"wins": 71,
+"win_rate": 0.6574,
+"pnl": 1435772.62,
+"avg_win": 41465.21,
+"avg_loss": -40763.71,
+"profit_factor": 1.952,
+"median_hold_h": 15.62,
+"median_notional": 658360
+},
+"long": {
+"n": 62,
+"wins": 37,
+"win_rate": 0.5968,
+"pnl": 11653.79,
+"avg_win": 25590.71,
+"avg_loss": -37408.1,
+"profit_factor": 1.012,
+"median_hold_h": 8.63,
+"median_notional": 582073
+},
+"short": {
+"n": 46,
+"wins": 34,
+"win_rate": 0.7391,
+"pnl": 1424118.83,
+"avg_win": 58740.4,
+"avg_loss": -47754.57,
+"profit_factor": 3.485,
+"median_hold_h": 22.55,
+"median_notional": 1082223
+},
+"tf_fit": {
+"1m": {
+"mean_abs_z": 3.996,
+"n_sig_2": 15,
+"n_tests": 20,
+"n_entries": 108
+},
+"5m": {
+"mean_abs_z": 3.778,
+"n_sig_2": 15,
+"n_tests": 20,
+"n_entries": 108
+},
+"15m": {
+"mean_abs_z": 2.768,
+"n_sig_2": 10,
+"n_tests": 20,
+"n_entries": 108
+},
+"1h": {
+"mean_abs_z": 1.886,
+"n_sig_2": 8,
+"n_tests": 20,
+"n_entries": 108
+},
+"4h": {
+"mean_abs_z": 1.263,
+"n_sig_2": 5,
+"n_tests": 20,
+"n_entries": 108
+},
+"1d": {
+"mean_abs_z": 1.322,
+"n_sig_2": 4,
+"n_tests": 19,
+"n_entries": 108
+}
+}
+}
+sessions {'US after-hours': 1, 'US pre-market': 7, 'KRX session (09:00-15:30 KST)': 7, 'asia/overnight': 8, 'US open 0-30min': 2, 'US cash session': 11, 'weekend': 2}
+lowtf_momentum_breakout 0.546 0.207 2.64 8.71 0.627 0.694 999683 436089
+volume_burst 0.583 0.294 1.98 6.59 0.635 0.689 706262 729511
+htf_exhaustion_plus_lowtf_trigger 0.139 0.038 3.61 5.43 0.8 0.634 816544 619229
+htf_exhaustion_fade 0.361 0.238 1.52 3.01 0.795 0.58 1357821 77952
+macd_cross_15m_1h 0.324 0.216 1.5 2.72 0.571 0.699 -132142 1567914
+ema_cross_15m_1h 0.167 0.129 1.29 1.16 0.722 0.644 213905 1221867
+htf_trend_aligned 0.269 0.301 0.89 -0.74 0.621 0.671 290345 1145428
+daily_ma120_side 0.37 0.441 0.84 -1.49 0.625 0.676 245315 1190458
+copier 59.969 20.385 -0.5354 x {'n_entries_covered': 108, 'posts': 1007, 'posts_relevant': 348, 'share_within_2h': 0.713, 'baseline_share_within_2h': 0.35, 'posted_after_share': 0.597, 'median_abs_lag_min': 17.9, 'note': 'All original posts since 2026-07-28 plus trade-keyword replies (full-archive search).'}

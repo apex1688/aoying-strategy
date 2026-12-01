@@ -1,0 +1,13 @@
+[PASS] position row count == summary.stats.overall.n (108 vs 108)
+[PASS] positionId set == trades_table.json position_id set (seed 108 / repo 108, missing 0, extra 0)
+[PASS] position-history merge key unique (108 rows / 108 unique)
+[PASS] order-history merge key duplicates tolerated (upstream multiset semantics) (278 rows / 273 unique / 5 duplicate slots)
+[PASS] transfer-history merge key unique (16 rows / 16 unique)
+[PASS] trade-history duplicate keys tolerated (upstream multiset semantics) (6994 rows / 5720 unique / 623 duplicated keys)
+[PASS] performance_charts has all keys analyze.py/extras.py read (missing: [])
+[PASS] chart_ALL_ROI shape == chart-data endpoint (dateTime/value) (181 points)
+[PASS] chart_ALL_PNL shape == chart-data endpoint (dateTime/value) (181 points)
+[PASS] x_posts derived ts/created_utc consistent with created_sgt (1007 posts)
+[PASS] x_posts is_reply mirrors reply 
+
+SEED VERIFY: ALL PASS

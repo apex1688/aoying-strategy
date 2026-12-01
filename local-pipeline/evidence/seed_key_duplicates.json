@@ -1,0 +1,5 @@
+{
+ "order_history_duplicate_slots": 5,
+ "trade_history_duplicate_keys": 623,
+ "note": "both are legal under collect.py merge_multiset semantics (split orders / same-second identical fills)"
+}

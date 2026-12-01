@@ -10,7 +10,7 @@ Static bilingual (中文 / English) dashboard that reverse-engineers the Binance
 
 **Disclaimer:** the strategy content is statistical inference, not the trader's published method, and not investment advice. Data as of 2026-11-29 from Binance public/unofficial endpoints. Not affiliated with the trader or Binance.
 
-By 大橙子 · [@0xVeryBigOrange](https://x.com/0xVeryBigOrange)
+By zgysgx · [@zgysgx](https://x.com/zgysgx)
 
 ## Data pipeline & nightly refresh
 

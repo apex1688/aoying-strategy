@@ -1,0 +1,8 @@
+==============================================================
+ aoying local pipeline | 2026-12-01 08:40:15 CST
+ proxy    : http://192.168.0.19:2268
+ python   : /mnt/apex20260930/apps/aoying-strategy/.venv/bin/python
+ klines   : symbols=<all> max=0 workers=3
+==============================================================
+
+── [collect] start 08:40:15

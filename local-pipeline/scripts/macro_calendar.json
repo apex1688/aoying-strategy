@@ -1,0 +1,256 @@
+{
+ "updated": "2026-11-30",
+ "note": "All times UTC. Earnings apply only to the related symbols (NVDA→NVDAUSDT; MU→MUUSDT/SKHYNIXUSDT/SNDKUSDT). NVDA Q4 FY27 date not yet announced. 2027 FOMC dates are tentative per the Fed.",
+ "related": {
+  "NVDA earnings": [
+   "NVDAUSDT"
+  ],
+  "MU earnings": [
+   "MUUSDT",
+   "SKHYNIXUSDT",
+   "SNDKUSDT"
+  ]
+ },
+ "events": [
+  {
+   "name": "NFP",
+   "utc": "2026-06-05T12:30",
+   "source": "bls.gov Schedule of Selected Releases (8:30am ET)"
+  },
+  {
+   "name": "CPI",
+   "utc": "2026-06-10T12:30",
+   "source": "bls.gov Schedule of Selected Releases (8:30am ET)"
+  },
+  {
+   "name": "PPI",
+   "utc": "2026-06-11T12:30",
+   "source": "bls.gov Schedule of Selected Releases (8:30am ET)"
+  },
+  {
+   "name": "FOMC",
+   "utc": "2026-06-17T18:00",
+   "source": "federalreserve.gov FOMC calendar (decision day, 2pm ET)"
+  },
+  {
+   "name": "MU earnings",
+   "utc": "2026-06-24T20:05",
+   "source": "Micron IR: FQ3 FY26 results Jun 24, 2026 (after close)"
+  },
+  {
+   "name": "NFP",
+   "utc": "2026-07-02T12:30",
+   "source": "bls.gov Schedule of Selected Releases (8:30am ET)"
+  },
+  {
+   "name": "CPI",
+   "utc": "2026-07-14T12:30",
+   "source": "bls.gov Schedule of Selected Releases (8:30am ET)"
+  },
+  {
+   "name": "PPI",
+   "utc": "2026-07-15T12:30",
+   "source": "bls.gov Schedule of Selected Releases (8:30am ET)"
+  },
+  {
+   "name": "FOMC",
+   "utc": "2026-07-29T18:00",
+   "source": "federalreserve.gov FOMC calendar (decision day, 2pm ET)"
+  },
+  {
+   "name": "NFP",
+   "utc": "2026-08-07T12:30",
+   "source": "bls.gov Schedule of Selected Releases (8:30am ET)"
+  },
+  {
+   "name": "CPI",
+   "utc": "2026-08-12T12:30",
+   "source": "bls.gov Schedule of Selected Releases (8:30am ET)"
+  },
+  {
+   "name": "PPI",
+   "utc": "2026-08-13T12:30",
+   "source": "bls.gov Schedule of Selected Releases (8:30am ET)"
+  },
+  {
+   "name": "NVDA earnings",
+   "utc": "2026-08-26T20:20",
+   "source": "NVIDIA IR: Q2 FY27 results (after close)"
+  },
+  {
+   "name": "NFP",
+   "utc": "2026-09-04T12:30",
+   "source": "bls.gov Schedule of Selected Releases (8:30am ET)"
+  },
+  {
+   "name": "PPI",
+   "utc": "2026-09-10T12:30",
+   "source": "bls.gov Schedule of Selected Releases (8:30am ET)"
+  },
+  {
+   "name": "CPI",
+   "utc": "2026-09-11T12:30",
+   "source": "bls.gov Schedule of Selected Releases (8:30am ET)"
+  },
+  {
+   "name": "FOMC",
+   "utc": "2026-09-16T18:00",
+   "source": "federalreserve.gov FOMC calendar (decision day, 2pm ET)"
+  },
+  {
+   "name": "MU earnings",
+   "utc": "2026-09-30T20:05",
+   "source": "Micron IR: FQ4 FY26 results (after close)"
+  },
+  {
+   "name": "NFP",
+   "utc": "2026-10-02T12:30",
+   "source": "bls.gov Schedule of Selected Releases (8:30am ET)"
+  },
+  {
+   "name": "CPI",
+   "utc": "2026-10-14T12:30",
+   "source": "bls.gov Schedule of Selected Releases (8:30am ET)"
+  },
+  {
+   "name": "PPI",
+   "utc": "2026-10-15T12:30",
+   "source": "bls.gov Schedule of Selected Releases (8:30am ET)"
+  },
+  {
+   "name": "FOMC",
+   "utc": "2026-10-28T18:00",
+   "source": "federalreserve.gov FOMC calendar (decision day, 2pm ET)"
+  },
+  {
+   "name": "NFP",
+   "utc": "2026-11-06T13:30",
+   "source": "bls.gov Schedule of Selected Releases (8:30am ET)"
+  },
+  {
+   "name": "CPI",
+   "utc": "2026-11-10T13:30",
+   "source": "bls.gov Schedule of Selected Releases (8:30am ET)"
+  },
+  {
+   "name": "PPI",
+   "utc": "2026-11-13T13:30",
+   "source": "bls.gov Schedule of Selected Releases (8:30am ET)"
+  },
+  {
+   "name": "NVDA earnings",
+   "utc": "2026-11-17T21:20",
+   "source": "NVIDIA IR: Q3 FY27 results Nov 17, 2026, ~1:20pm PT"
+  },
+  {
+   "name": "NFP",
+   "utc": "2026-12-04T13:30",
+   "source": "bls.gov Schedule of Selected Releases (8:30am ET)"
+  },
+  {
+   "name": "FOMC",
+   "utc": "2026-12-09T19:00",
+   "source": "federalreserve.gov FOMC calendar (decision day, 2pm ET)"
+  },
+  {
+   "name": "CPI",
+   "utc": "2026-12-10T13:30",
+   "source": "bls.gov Schedule of Selected Releases (8:30am ET)"
+  },
+  {
+   "name": "PPI",
+   "utc": "2026-12-15T13:30",
+   "source": "bls.gov Schedule of Selected Releases (8:30am ET)"
+  },
+  {
+   "name": "MU earnings",
+   "utc": "2026-12-17T21:05",
+   "source": "Micron IR press release Nov 19, 2026: FQ1 FY27 call Dec 17, 2026"
+  },
+  {
+   "name": "NFP",
+   "utc": "2027-01-08T13:30",
+   "source": "bls.gov Schedule of Selected Releases (8:30am ET)"
+  },
+  {
+   "name": "CPI",
+   "utc": "2027-01-13T13:30",
+   "source": "bls.gov Schedule of Selected Releases (8:30am ET)"
+  },
+  {
+   "name": "PPI",
+   "utc": "2027-01-14T13:30",
+   "source": "bls.gov Schedule of Selected Releases (8:30am ET)"
+  },
+  {
+   "name": "FOMC",
+   "utc": "2027-01-27T19:00",
+   "source": "federalreserve.gov FOMC calendar (decision day, 2pm ET) · tentative"
+  },
+  {
+   "name": "NFP",
+   "utc": "2027-02-05T13:30",
+   "source": "bls.gov Schedule of Selected Releases (8:30am ET)"
+  },
+  {
+   "name": "CPI",
+   "utc": "2027-02-11T13:30",
+   "source": "bls.gov Schedule of Selected Releases (8:30am ET)"
+  },
+  {
+   "name": "PPI",
+   "utc": "2027-02-12T13:30",
+   "source": "bls.gov Schedule of Selected Releases (8:30am ET)"
+  },
+  {
+   "name": "NFP",
+   "utc": "2027-03-05T13:30",
+   "source": "bls.gov Schedule of Selected Releases (8:30am ET)"
+  },
+  {
+   "name": "CPI",
+   "utc": "2027-03-10T13:30",
+   "source": "bls.gov Schedule of Selected Releases (8:30am ET)"
+  },
+  {
+   "name": "PPI",
+   "utc": "2027-03-12T13:30",
+   "source": "bls.gov Schedule of Selected Releases (8:30am ET)"
+  },
+  {
+   "name": "FOMC",
+   "utc": "2027-03-17T18:00",
+   "source": "federalreserve.gov FOMC calendar (decision day, 2pm ET) · tentative"
+  },
+  {
+   "name": "FOMC",
+   "utc": "2027-04-28T18:00",
+   "source": "federalreserve.gov FOMC calendar (decision day, 2pm ET) · tentative"
+  },
+  {
+   "name": "FOMC",
+   "utc": "2027-06-09T18:00",
+   "source": "federalreserve.gov FOMC calendar (decision day, 2pm ET) · tentative"
+  },
+  {
+   "name": "FOMC",
+   "utc": "2027-07-28T18:00",
+   "source": "federalreserve.gov FOMC calendar (decision day, 2pm ET) · tentative"
+  },
+  {
+   "name": "FOMC",
+   "utc": "2027-09-15T18:00",
+   "source": "federalreserve.gov FOMC calendar (decision day, 2pm ET) · tentative"
+  },
+  {
+   "name": "FOMC",
+   "utc": "2027-10-27T18:00",
+   "source": "federalreserve.gov FOMC calendar (decision day, 2pm ET) · tentative"
+  },
+  {
+   "name": "FOMC",
+   "utc": "2027-11-17T19:00",
+   "source": "federalreserve.gov FOMC calendar (decision day, 2pm ET) · tentative"
+  }
+ ]
+}

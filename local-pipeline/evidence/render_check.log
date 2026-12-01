@@ -1,0 +1,21 @@
+[PASS] no JSON parse error banner 
+[PASS] DOM size indicates real render (361470 bytes)
+[PASS] visible text length (85046 chars)
+  numeric tokens in rendered text: 7028
+[PASS] rendered page contains numeric KPI values (7028 numeric tokens)
+[PASS] rendered text contains '熬鹰' 
+[PASS] rendered text contains '胜率' 
+[PASS] rendered text contains '净赚' 
+[PASS] rendered text contains '笔' 
+[PASS] rendered text contains 'U' 
+[PASS] KPI present: closed positions (108 笔) 
+[PASS] KPI present: net pnl (144 万 U) 
+[PASS] KPI present: short win rate (74%) 
+[PASS] KPI present: full-period pnl (2,882,495 U) 
+[PASS] KPI present: median hold (15.62h) 
+[PASS] KPI present: adds (128 次加仓) 
+
+  --- rendered excerpt (first 900 chars) ---
+  熬鹰资本 策略拆解 · 交易记录与指标反推 🦅 熬鹰资本 · 策略拆解 更新 12-01 08:38 SGT @0xVeryBigOrange 中 EN 总览 全周期与风险 策略画像 指标证据 交易明细 多空与品种 推文×交易 推文与下载 一句话结论 最后更新 2026-12-01 08:38 (UTC+8) 事件驱动、敢于做空、顺势加仓：熬鹰 7/31–11/30 共 108 笔实盘净赚 144 万 U ，空单胜率 74% ，一笔 ETH 大空单拿下 66% 的利润（放到 6/3 开号以来全周期 288 万 U 里约占 33%）——看准大行情时敢重仓、拿得住，是他最核心的本事。 全周期 6/3–12/1（币安日线口径） +2,882,495 U 其中 7/31 前约 81 万 U（28%），没有逐笔明细 · ETH 那笔空单占 33% 逐笔口径 7/31–11/30（108 笔已平仓） +1,435,773 U 本站大部分分析基于这一段 · ETH 那笔占 66% 空单胜率 74% 46 笔 · +1,424,119 U 加仓发生在浮盈之后 73% 共 128 次加仓 · 多给赚钱的仓位加码 单笔 ETH 空单占总利润 66% +941,979 U · 抓住大波段 中位持仓 15.62h 空单中位 22.55h · 拿得住 分析：大橙子 @0xVeryBigOrange 熬鹰资本：从 108 笔实盘反推他的交易策略 币安带单号 5075281354358777856 · X @thankUcrypto TradFi 品种 API 下单 90天收益榜第1 收益额榜第1 跟单 1000/1000 分润 10.00% ⚠️ 免责声明： 本站的“策略/指标”内容全部是根据公开成交记录做的 统计推断 ，不是熬鹰本人公布的策略， 不构成任何投资建议 。数据截至 2026-12-01 08:38 (UTC+8)，来自币安网页背后的公开/非官方接口，可能不完整或随时变化。他本人在带单简介里写着“超高杠杆，不建议跟”。 一、总览 07-31 – 11-30 全部 108 笔已平仓仓位的
+
+RENDER CHECK: ALL PASS
